@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter:wght@400;500;600;700&amp;family=Noto+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Learn Extra - Manage Subscription</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #13a4ec;
+        --secondary-color: #f0f3f4;
+        --text-primary: #111618;
+        --text-secondary: #617c89;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+</head>
+<body class="bg-gray-50 text-[var(--text-primary)]" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-10 flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 bg-white px-10 py-4 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="size-8 text-[var(--primary-color)]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_319)">
+<path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z" fill="currentColor"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_319">
+<rect fill="white" height="48" width="48"></rect>
+</clipPath>
+</defs>
+</svg>
+</div>
+<h1 class="text-xl font-bold tracking-tight">Learn Extra</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-gray-600 hover:text-[var(--primary-color)] transition-colors" href="home.html">Home</a>
+<a class="text-sm font-medium text-gray-600 hover:text-[var(--primary-color)] transition-colors" href="course.html">Courses</a>
+<a class="text-sm font-medium text-gray-600 hover:text-[var(--primary-color)] transition-colors" href="about us.html">About</a>
+<a class="text-sm font-medium text-gray-600 hover:text-[var(--primary-color)] transition-colors" href="payment.html">payment</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded-full h-10 w-10 text-gray-500 hover:bg-gray-100 hover:text-[var(--primary-color)] transition-colors">
+<span class="material-symbols-outlined"> notifications </span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCpFSBvMOFNA0Nm2_ltflgGRl06GmJ8cQrSxfn5Nw36vY6CKDt4sgyx_FTUrzES8v7LkKKWAgrus2hQztw5k1VDV1LzPFq9J1tjOh0zheVwjG1XQAc34VzMEji2ew42aX7n3DbX7aPn2NqCBuHDrAwkO3i5btbkqt28U6W1ytP88W07KnH7iIcPesr0DjxdAoxo0emjkSK8IyMTi4F4OKxSJTlX3U4UXadYW-lJzMNsm0Tsd139pgzkOyEXbqimaNM0nS6Tzj5Wfz4_");'></div>
+</div>
+</header>
+<main class="flex-1 px-4 sm:px-6 lg:px-8 py-12">
+<div class="max-w-4xl mx-auto">
+<div class="mb-8">
+<h1 class="text-3xl font-bold tracking-tight">Manage Subscription</h1>
+<p class="text-[var(--text-secondary)] mt-1">View and manage your current subscription details, billing history, and payment methods.</p>
+</div>
+<div class="space-y-10">
+<section>
+<h2 class="text-xl font-semibold mb-4">Current Subscription</h2>
+<div class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="text-[var(--primary-color)] flex items-center justify-center rounded-full bg-blue-100 shrink-0 size-12">
+<span class="material-symbols-outlined text-3xl"> star </span>
+</div>
+<div>
+<p class="text-lg font-semibold text-[var(--text-primary)]">Premium Plan</p>
+<div class="flex items-center gap-2">
+<span class="inline-block h-2 w-2 rounded-full bg-green-500"></span>
+<p class="text-sm text-green-600 font-medium">Active</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:items-end gap-2 shrink-0 w-full sm:w-auto">
+<p class="text-xl font-bold text-right">$29.99<span class="text-base font-medium text-[var(--text-secondary)]">/month</span></p>
+<div class="flex gap-2 w-full sm:w-auto">
+<button class="w-full sm:w-auto flex min-w-[84px] items-center justify-center rounded-md h-10 px-4 bg-[var(--secondary-color)] text-[var(--text-primary)] text-sm font-semibold hover:bg-gray-200 transition-colors">
+<span class="truncate">Upgrade Plan</span>
+</button>
+<button class="w-full sm:w-auto flex min-w-[84px] items-center justify-center rounded-md h-10 px-4 bg-red-500 text-white text-sm font-semibold hover:bg-red-600 transition-colors">
+<span class="truncate">Cancel</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-xl font-semibold mb-4">Billing History</h2>
+<div class="bg-white rounded-lg shadow-sm border border-gray-200 overflow-x-auto">
+<table class="w-full">
+<thead class="bg-gray-50">
+<tr>
+<th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Date</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Description</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Amount</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Status</th>
+<th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Invoice</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-200">
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-[var(--text-secondary)]">Mar 15, 2024</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-[var(--text-secondary)]">Premium Plan Subscription</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-[var(--text-secondary)]">$29.99</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800"> Paid </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+<a class="text-[var(--primary-color)] hover:text-blue-700" href="#">Download</a>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-[var(--text-secondary)]">Feb 15, 2024</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-[var(--text-secondary)]">Premium Plan Subscription</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-[var(--text-secondary)]">$29.99</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800"> Paid </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+<a class="text-[var(--primary-color)] hover:text-blue-700" href="#">Download</a>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-[var(--text-secondary)]">Jan 15, 2024</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-[var(--text-secondary)]">Premium Plan Subscription</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-[var(--text-secondary)]">$29.99</td>
+<td class="px-6 py-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800"> Paid </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
+<a class="text-[var(--primary-color)] hover:text-blue-700" href="#">Download</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section>
+<h2 class="text-xl font-semibold mb-4">Payment Method</h2>
+<div class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center w-12 h-8 rounded-md border border-gray-200">
+<img alt="Mastercard" class="h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5RZn6RE0P3q_Xb0psHewrmWKpgZcnHUw7g2EqAOZCv4Oe3jRbYhV6aZTlVxqPIs369LVWCNy9jMTJgCZhebspPagpApJU6SJnSJoAsq6pf7wTiM6a9o20eeeVZLNIGh87PHH0g0ELZZ7vfEdXMlNkcPA29T8nAegqfya5fDggMrA0IcVi6W64073of0n-qAQy8haNFMwG-91m8HOHxJth9JPy-Gwhscv7eLTlzi_vPY_YqztiZQRsL_h4iBQMo7ci9KTJumq6o45V"/>
+</div>
+<div>
+<p class="text-base font-medium text-[var(--text-primary)]">Mastercard ending in 4242</p>
+<p class="text-sm text-[var(--text-secondary)]">Expires 08/2025</p>
+</div>
+</div>
+<button class="flex min-w-[84px] items-center justify-center rounded-md h-10 px-4 bg-[var(--primary-color)] text-white text-sm font-semibold hover:bg-blue-700 transition-colors">
+<span class="truncate">Update Method</span>
+</button>
+</div>
+<p class="text-xs text-gray-500 mt-3 px-1">By updating your payment method, you agree to our terms and conditions.</p>
+</section>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Learn Extra - Contact Us</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --primary-color: #13a4ec; }
+    .fade-up { opacity: 0; transform: translateY(30px); animation: fadeUp 1s ease-out forwards; }
+    .fade-delay { animation-delay: 0.3s; }
+    @keyframes fadeUp { to { opacity: 1; transform: translateY(0); } }
+
+    
+    .floating-social {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 999;
+    }
+    .floating-social a {
+      background: white;
+      border-radius: 50%;
+      padding: 14px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease, 0.3s ease;
+      position: relative;
+      animation: pulse 2s infinite;
+    }
+    .floating-social a:hover {
+      transform: scale(1.15) rotate(10deg);
+      background: var(--primary-color);
+      color: white;
+      animation: none;
+    }
+
+  
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(19, 164, 236, 0.6); }
+      70% { box-shadow: 0 0 0 12px rgba(19, 164, 236, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(19, 164, 236, 0); }
+      
+    }
+  .floating-social {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 999;
+  }
+  .floating-social a {
+    background: white;
+    border-radius: 50%;
+    padding: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, 0.3s ease;
+    position: relative;
+    animation: pulse 2s infinite;
+  }
+  .floating-social a:hover {
+    transform: scale(1.15) rotate(10deg);
+    background: var(--primary-color);
+    color: white;
+    animation: none;
+  }
+
+  
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(19, 164, 236, 0.6); }
+    70% { box-shadow: 0 0 0 12px rgba(19, 164, 236, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(19, 164, 236, 0); }
+  }
+
+  
+  .whatsapp-icon {
+    animation: pulse-green 2s infinite;
+  }
+  @keyframes pulse-green {
+    0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6); }
+    70% { box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+  }
+</style>
+
+<div class="floating-social">
+  <a href="mailto:support@learnextra.com" title="Email">
+    <i class="fa-solid fa-envelope fa-lg"></i>
+  </a>
+  <a href="https://www.google.com" target="_blank" title="Google">
+    <i class="fa-brands fa-google fa-lg"></i>
+  </a>
+  <a href="https://www.facebook.com" target="_blank" title="Facebook">
+    <i class="fa-brands fa-facebook fa-lg"></i>
+  </a>
+  <a href="https://wa.me/919876543210" target="_blank" title="WhatsApp" class="whatsapp-icon">
+    <i class="fa-brands fa-whatsapp fa-lg"></i>
+  </a>
+</div>
+
+  </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+
+  <header class="flex items-center justify-between px-8 py-4 shadow bg-white sticky top-0 z-50">
+    <div class="flex items-center gap-3 text-2xl font-bold text-[#111618]">
+      <svg class="h-8 w-8 text-[var(--primary-color)]" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM10.5 17.5v-11l9 5.5-9 5.5z"></path>
+      </svg>
+      Learn Extra
+    </div>
+    <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+      <a href="home.html" class="hover:text-[var(--primary-color)]">Home</a>
+      <a href="course.html" class="hover:text-[var(--primary-color)]">Courses</a>
+      <a href="about us.html" class="hover:text-[var(--primary-color)]">About</a>
+      <a href="contact.html" class="text-[var(--primary-color)] font-bold">Contact</a>
+    </nav>
+    <div class="flex gap-3">
+      <button class="bg-[var(--primary-color)] text-white px-4 py-2 rounded-lg font-bold hover:bg-opacity-90">Sign up</button>
+      <button class="bg-gray-200 px-4 py-2 rounded-lg font-bold hover:bg-gray-300">Log in</button>
+    </div>
+  </header>
+
+  
+  <section class="bg-gradient-to-r from-[var(--primary-color)] to-blue-500 text-white py-16 text-center">
+    <h1 class="text-4xl md:text-5xl font-extrabold fade-up">Get in Touch</h1>
+    <p class="mt-4 text-lg fade-up fade-delay">We’d love to hear from you! Send us a message and we’ll respond as soon as possible.</p>
+  </section>
+
+  <section class="max-w-5xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12 items-center">
+  
+    <div class="fade-up">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">Contact Information</h2>
+      <p class="text-gray-600 mb-6">Have questions about courses, partnerships, or support? Reach out anytime.</p>
+      <ul class="space-y-4 text-gray-700">
+        <li class="flex items-center gap-3">
+          <span class="material-symbols-outlined text-[var(--primary-color)]">call</span>
+          <span>+91 98765 43210</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <span class="material-symbols-outlined text-[var(--primary-color)]">mail</span>
+          <span>support@learnextra.com</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <span class="material-symbols-outlined text-[var(--primary-color)]">location_on</span>
+          <span>chennai, India</span>
+        </li>
+      </ul>
+    </div>
+    <div class="bg-white p-8 rounded-xl shadow-lg fade-up fade-delay">
+      <form class="space-y-5">
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Name</label>
+          <input type="text" placeholder="Your full name" class="mt-1 w-full rounded-md border-gray-300 bg-gray-50 px-4 py-3 focus:border-[var(--primary-color)] focus:ring-2 focus:ring-[var(--primary-color)]" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Email</label>
+          <input type="email" placeholder="you@example.com" class="mt-1 w-full rounded-md border-gray-300 bg-gray-50 px-4 py-3 focus:border-[var(--primary-color)] focus:ring-2 focus:ring-[var(--primary-color)]" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Message</label>
+          <textarea rows="4" placeholder="Write your message..." class="mt-1 w-full rounded-md border-gray-300 bg-gray-50 px-4 py-3 focus:border-[var(--primary-color)] focus:ring-2 focus:ring-[var(--primary-color)]"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-[var(--primary-color)] text-white font-bold py-3 rounded-lg shadow hover:bg-opacity-90 transition">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  
+  <section class="w-full h-80 fade-up">
+    <iframe class="w-full h-full rounded-lg shadow" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31096.34252505947!2d80.2209792766905!3d13.082680199999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5265d34e5cf4d1%3A0xb0e77c4d4bbd00a5!2sChennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1676377089080!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+  </section>
+
+
+  <footer class="bg-white border-t mt-12 py-6 text-center text-sm text-gray-500">
+    © 2025 Learn Extra. All rights reserved.
+  </footer>
+
+  <div class="floating-social">
+    <a href="mailto:support@learnextra.com" title="Email">
+      <i class="fa-solid fa-envelope fa-lg"></i>
+    </a>
+    <a href="https://www.google.com" target="_blank" title="Google">
+      <i class="fa-brands fa-google fa-lg"></i>
+    </a>
+    <a href="https://www.facebook.com" target="_blank" title="Facebook">
+      <i class="fa-brands fa-facebook fa-lg"></i>
+    </a>
+    <a href="https://wa.me/919876543210" target="_blank" title="WhatsApp">
+      <i class="fa-brands fa-whatsapp fa-lg"></i>
+      </a>
+  </div>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <script src="https://kit.fontawesome.com/4f4293bd5c.js" crossorigin="anonymous"></script>
+</body>
+</html>
